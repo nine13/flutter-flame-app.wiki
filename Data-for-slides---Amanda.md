@@ -2,20 +2,16 @@
 * Dart is an open source, puerly object-oriented, optionally types, and a class-based programming language. It was released by two Google engineers in November of 2013.
 * It has excellent support for functional and reactive programming.
 * Key things about Dart: 
-     flexible - you can write code and run it anywhere 
-     open source - no need to worry about licensing issues
-     easy to learn - simple syntax, strongly statically typed and supports type 
-                     interference. This will auto-detect data types. 
-     great tooling support - Introduction and tutorials for beginers in very solid and 
-                     easy to follow. Great documentation at dart.dev. Very compatiable 
-                     with JavaScript. Almost zero friction between Dart and any other 
-                     language. Almost every IDE supports Dart - heavy or light. Compiles fast and consice. Faster than Java, C and JavaScript. Type-safe and complied with both AOT (ahead of time) and JIT (just-in-time) compilers.
-     used by Flutter - allows for hot reload using JIT compilation
-     it is backed by Google.
-* By using Dart with Flutter you can write apps for cross-platform. You can run your code on both Andriod and iOS, similarly to React Native. 
-* Google created Flutter to replace Facebook's React Native. 
-* Used by companies like Adobe, MailChimp, JetBrains are using Dart in production
-* Quickly replacing the need for other bloated languages. 
+   * flexible - you can write code and run it anywhere 
+   * open source - no need to worry about licensing issues
+   * easy to learn - simple syntax, strongly statically typed and supports type interference. This will auto-detect data types. 
+   * great tooling support - Introduction and tutorials for beginers in very solid and easy to follow. Great documentation at dart.dev. Very compatiable 
+with JavaScript. Almost zero friction between Dart and any other language. Almost every IDE supports Dart - heavy or light. Compiles fast and consice. Faster than Java, C and JavaScript. Type-safe and complied with both AOT (ahead of time) and JIT (just-in-time) compilers.
+   * used by Flutter - allows for hot reload using JIT compilation it is backed by Google.
+   * By using Dart with Flutter you can write apps for cross-platform. You can run your code on both Andriod and iOS, similarly to React Native. 
+   * Google created Flutter to replace Facebook's React Native. 
+   * Used by companies like Adobe, MailChimp, JetBrains are using Dart in production
+   * Quickly replacing the need for other bloated languages. 
 
 ## 1. Flutter
 
@@ -39,7 +35,7 @@
    3. delete - this event is called when an object is deleted on the server
 
 ## 4. Dependencies & Extra Packages
-* When creating apps with Flutter you have to include dependencies for different packages or SDKs that you want to include. Some of the main ones that we are using are flame, Real Time, Backendlist, Json, socket.io, .....
+* When creating apps with Flutter you have to include dependencies for different packages or SDKs that you want to include. Some of the main ones that we are using are flame, Real Time, Backendless, Json, socket.io, hummingbird, .....
 
 
 5. Explain our stack
