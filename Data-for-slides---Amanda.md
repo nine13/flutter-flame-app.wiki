@@ -10,8 +10,9 @@
 
 2. Backendless SDK for Flutter
 * We are using an extra SDK package that works amazing with Flutter, it is called the Backendless SDK for Flutter. This provides everything a Flutter backend needs such as real-time database, user management, push notifications, Codeless logic, and much more. 
-* There is a backendless database that comes with this SDK that we are going to look into. This gives you a real-time update as you go by incorporating the API for the tables that you create. 
-* If we want to go live with GooglePlay or the AppStore we can use the SDKs the backendless has to establish a live maintained connection to their real-time servers.
+* There is a Backendless database that comes with this SDK that we are going to look into. This gives you a real-time update as you go by incorporating the API for the tables that you create. 
+* If we want to go live with GooglePlay or the AppStore we can use the SDKs the Backendless has to establish a live maintained connection to their real-time servers.
+* Direct access to their product training manager who can help with any questions.
 
 3. Real Time Database
 * By using Backendless's Real Time Database, we will be able to allow the application to display up-to-date data without any additional user actions (such as pull to refresh) or require any additional requests to the server. 
