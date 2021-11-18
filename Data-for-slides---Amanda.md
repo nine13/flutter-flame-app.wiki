@@ -5,7 +5,7 @@
    * flexible - you can write code and run it anywhere 
    * open source - no need to worry about licensing issues
    * easy to learn - simple syntax, strongly statically typed, and supports type interference. This will auto-detect data types. 
-   * great tooling support - Introduction and tutorials for beginners in very solid and easy to follow. Great documentation at dart.dev. Very compatible with JavaScript. Almost zero friction between Dart and any other language. Almost every IDE supports Dart - heavy or light. Compiles fast and concise. Faster than Java, C, and JavaScript. Type-safe and complied with both AOT (ahead of time) and JIT (just-in-time) compilers.
+   * great tooling support - Introduction and tutorials for beginners in very solid and easy to follow. Great documentation at dart.dev. Very compatible with JavaScript. Almost zero friction between Dart and any other language. Almost every IDE supports Dart - heavy or light. (add examples here) Compiles fast and concise. Faster than Java, C, and JavaScript. Type-safe and complied with both AOT (ahead of time) and JIT (just-in-time) compilers.
    * used by Flutter - allows for hot reload using JIT compilation it is backed by Google.
    * By using Dart with Flutter you can write apps for cross-platform. You can run your code on both Andriod and iOS, similarly to React Native. 
    * Google created Flutter to replace Facebook's React Native. 
